@@ -1,15 +1,10 @@
 =======================Docker Conceptos Básicos=======================
 
-Imagen: Es una plantilla o molde para crear contenedores, es inmutable y se construye con
-   un Dockerfile, se construye como una clase en programación orientada a objetos. Las imágenes
-   pueden ser de programas, sistemas operativos, paqueterías, librerías o extensiones de otros
-   programas.
+Imagen: Es una plantilla o molde para crear contenedores, es inmutable y se construye con un Dockerfile, se construye como una clase en programación orientada a objetos. Las imágenes pueden ser de programas, sistemas operativos, paqueterías, librerías o extensiones de otros programas.
 
-Contenedor: Es una instancia en ejecución de una imagen, es ligero, aislado
-y tiene su propio sistema de archivos, red y procesos, se puede iniciar, detener y borrar.
+Contenedor: Es una instancia en ejecución de una imagen, es ligero, aislado y tiene su propio sistema de archivos, red y procesos, se puede iniciar, detener y borrar.
 
-Volumen: Sirve para guardar datos de forma persistente, vive fuera del contenedor, permite
-   que los datos sobrevivan aunque borras el servidor y es ideal para bases de datos.
+Volumen: Sirve para guardar datos de forma persistente, vive fuera del contenedor, permite que los datos sobrevivan aunque borras el servidor y es ideal para bases de datos.
 
 
 =======================Docker Comandos Básicos=======================
@@ -55,21 +50,6 @@ ya que en el caso presente es para meterse a un sistema operativo comprimido en 
 & docker logs -F [nombre de contenedor] --> Muestra los registros del contenedor en tiempo real.
 & docker inspect [nombre de contenedor] --> Muestra los detalles técnicos del contenedor.
 
-=======================Docker Comandos de Volúmenes=======================
-
-@ docker volume ls -------> Muestra todos los volúmenes.
-@ docker volume create [nombre de volumen] --> Crea un volumen.
-@ docker volume rm  [nombre de volumen] -----> Elimina un volumen.
-@ docker volume prune -----------------------> Elimina volúmenes sin usar.
-
-Como usar un volumen anteriormente creado:
-docker run -v [nombre de volumen]:/var/lib/postgresql/data [nombre de imagen]
-
-=======================Docker Comandos de Red=======================
-
-: docker network ls --------> Muestra las redes configuradas.
-: docker network create [nombre de red] ---> Crea una red.
-: docker run --network [nombre de red] [nombre de imagen] ---> establece la red en una imagen.
 
 
 =======================DockerHub 101=======================
